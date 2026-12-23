@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Futbol kültürü ve taraftar mirası">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b1f24"/>
+      <stop offset="1" stop-color="#160f18"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#wall)"/>
+  <g opacity=".15" fill="#e8c8a0">
+    <rect x="0" y="70" width="900" height="8"/>
+    <rect x="0" y="190" width="900" height="8"/>
+    <rect x="0" y="310" width="900" height="8"/>
+  </g>
+  <g>
+    <rect x="85" y="95" width="190" height="250" rx="4" fill="#dfcfb2"/>
+    <rect x="105" y="115" width="150" height="210" fill="#071d38"/>
+    <path d="M180 115c-48 55-45 139 0 210 45-71 48-155 0-210z" fill="#e8eced"/>
+    <circle cx="180" cy="220" r="28" fill="#c7a45b"/>
+  </g>
+  <g>
+    <rect x="355" y="70" width="190" height="275" rx="4" fill="#d4b98d"/>
+    <rect x="375" y="90" width="150" height="235" fill="#f0ede2"/>
+    <path d="M450 120c-38 32-49 84-30 175h60c19-91 8-143-30-175z" fill="#8fae9a"/>
+    <rect x="425" y="150" width="50" height="72" rx="20" fill="#071d38"/>
+  </g>
+  <g>
+    <rect x="625" y="110" width="190" height="235" rx="4" fill="#bda889"/>
+    <rect x="645" y="130" width="150" height="195" fill="#182b40"/>
+    <path d="M720 158l38 42-38 42-38-42z" fill="#c7a45b"/>
+    <circle cx="720" cy="200" r="18" fill="#f1ead8"/>
+  </g>
+  <rect x="45" y="380" width="810" height="90" fill="#0b1725"/>
+  <rect x="65" y="395" width="770" height="12" fill="#c7a45b"/>
+  <g fill="#f1ead8">
+    <circle cx="160" cy="435" r="18"/>
+    <circle cx="450" cy="435" r="18"/>
+    <circle cx="740" cy="435" r="18"/>
+  </g>
+  <rect x="0" y="0" width="900" height="520" fill="none" stroke="#071d38" stroke-opacity=".18" stroke-width="18"/>
+</svg>
