@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Arkeolojik eserler sergisi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5c49e"/>
+      <stop offset=".65" stop-color="#8c7352"/>
+      <stop offset="1" stop-color="#4b3a2c"/>
+    </linearGradient>
+    <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eee6d2"/>
+      <stop offset="1" stop-color="#bcae8d"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <rect y="390" width="900" height="130" fill="#3b3026"/>
+  <g opacity=".18" fill="#fff">
+    <rect x="62" y="36" width="6" height="354"/>
+    <rect x="832" y="36" width="6" height="354"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="85" y="338" width="730" height="82" rx="3" fill="url(#plinth)"/>
+    <rect x="105" y="420" width="690" height="25" fill="#d9cfb7"/>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="250" cy="337" rx="74" ry="18" fill="#402f22"/>
+    <path d="M176 320c8-78 34-126 74-126s66 48 74 126c-13 26-135 26-148 0z" fill="#b9783f"/>
+    <path d="M210 210c18-22 62-22 80 0-24 12-56 12-80 0z" fill="#d5a56b"/>
+    <path d="M190 280c34 18 86 18 120 0" fill="none" stroke="#74482d" stroke-width="10"/>
+    <path d="M205 248c24 13 66 13 90 0" fill="none" stroke="#dda86c" stroke-width="7"/>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="455" cy="338" rx="82" ry="18" fill="#3d3025"/>
+    <path d="M372 325c4-100 32-166 83-166s79 66 83 166c-18 24-148 24-166 0z" fill="#a9a078"/>
+    <ellipse cx="455" cy="159" rx="47" ry="16" fill="#5f6048"/>
+    <ellipse cx="455" cy="159" rx="31" ry="9" fill="#2e3027"/>
+    <path d="M390 270c38 20 92 20 130 0M399 230c32 16 80 16 112 0" fill="none" stroke="#67684f" stroke-width="8"/>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="665" cy="338" rx="68" ry="16" fill="#3d3025"/>
+    <path d="M610 323c3-64 18-106 55-106s52 42 55 106c-14 20-96 20-110 0z" fill="#7d5a3d"/>
+    <ellipse cx="665" cy="217" rx="43" ry="12" fill="#8e704e"/>
+    <path d="M635 258c18 12 42 12 60 0M628 290c22 14 52 14 74 0" fill="none" stroke="#b89a67" stroke-width="7"/>
+  </g>
+  <g fill="#e9dfbd" opacity=".85">
+    <circle cx="738" cy="86" r="4"/>
+    <circle cx="768" cy="112" r="7"/>
+    <circle cx="804" cy="72" r="3"/>
+  </g>
+  <rect x="0" y="0" width="900" height="520" fill="none" stroke="#071d38" stroke-opacity=".18" stroke-width="18"/>
+</svg>
