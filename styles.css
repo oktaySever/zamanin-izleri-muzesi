@@ -82,9 +82,9 @@ button { cursor: pointer; }
 .collection-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .collection-card { position: relative; border: 1px solid rgba(255,255,255,.12); }
 .collection-image { height: 260px; background-position: center; background-size: cover; filter: saturate(.7); }
-.football-matches { background-image: url("https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80"); }
-.football-archives { background-image: url("https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&q=80"); }
-.football-culture { background-image: url("https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=80"); }
+.football-matches { background-image: url("assets/futbol-maclari.jpg"); }
+.football-archives { background-image: url("assets/futbol-belgeleri.jpg"); }
+.football-culture { background-image: url("assets/futbol-mirasi.jpg"); }
 .collection-card h3 { margin: 24px 26px 8px; font-family: "Cormorant Garamond", serif; font-size: 28px; }
 .collection-card p { margin: 0 26px 18px; color: rgba(255,255,255,.62); font-size: 13px; line-height: 1.7; }
 .card-number { position: absolute; top: 18px; left: 18px; width: 38px; height: 38px; display: grid; place-items: center; background: var(--navy); color: var(--gold-light); font-size: 11px; }
